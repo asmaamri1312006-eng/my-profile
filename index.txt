@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <title>Boris Paillard's profile</title>
+  <meta name="description" content="This is Boris' profile">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- INTRODUCTION -->
+    <div class="card-white">
+      <div class="intro">
+        <div class="avatar">BP</div>
+        <div class="intro-text">
+          <h1>Boris Paillard</h1>
+          <p class="subtitle">Full-Stack Developer & Co-founder at Le Wagon</p>
+          <span class="badge">Paris, France</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- RESEAUX SOCIAUX -->
+    <div class="card-white">
+      <h2>Reseaux sociaux</h2>
+      <ul class="list-inline">
+        <li>
+          <a href="#">
+            <i class="fab fa-facebook-f"></i> Facebook
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <i class="fab fa-linkedin-in"></i> LinkedIn
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <i class="fab fa-twitter"></i> Twitter
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <i class="fab fa-github"></i> GitHub
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- COMPETENCES -->
+    <div class="card-white">
+      <h2>Competences</h2>
+      <div class="skill-grid">
+
+        <div class="skill-item">
+          <div class="skill-name">HTML / CSS</div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="width: 95%;"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-name">JavaScript</div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="width: 88%;"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-name">Ruby on Rails</div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="width: 80%;"></div>
+          </div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-name">SQL / Bases de donnees</div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="width: 75%;"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- EXPERIENCES -->
+    <div class="card-white">
+      <h2>Experiences</h2>
+
+      <div class="exp-item">
+        <div class="exp-dot"></div>
+        <div class="exp-content">
+          <div class="exp-date">2013 - Present</div>
+          <h3>Co-fondateur - Le Wagon</h3>
+          <p>Bootcamp de coding intensif, formation au developpement web pour entrepreneurs et professionnels.</p>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-dot"></div>
+        <div class="exp-content">
+          <div class="exp-date">2010 - 2013</div>
+          <h3>Developpeur Full-Stack</h3>
+          <p>Developpement d'applications web avec Ruby on Rails et JavaScript.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="card-white footer">
+      <ul class="list-inline">
+        <li><a href="#">Accueil</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Portfolio</a></li>
+      </ul>
+      <p class="copyright">2025 Boris Paillard - Tous droits reserves</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
